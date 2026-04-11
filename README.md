@@ -1,3 +1,7 @@
+> Fork based on upstream v21.  
+> Fix silent download failures caused by invalid Windows filenames.
+> Fixes incorrect download tracking (was marking queued items as downloaded) and enables automatic downloads (no save prompts).
+
 # Grok Imagine – Bulk Favorites Downloader
 
 > 🙏 Special thanks to **Medicine-Tall** and **sb0rra_marc1ssima** for their feature suggestions and bug reports — your feedback directly shaped this script.
